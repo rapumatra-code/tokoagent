@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0f172a"/>
+<text x="600" y="72" text-anchor="middle" font-family="system-ui,sans-serif" font-size="44" font-weight="700" fill="#e2e8f0">TokoAgent — open agentic website</text>
+<text x="600" y="112" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" fill="#94a3b8">Agent network published as data, executed in the visitor's browser</text>
+<g font-family="system-ui,sans-serif" font-size="21" fill="#e2e8f0" text-anchor="middle">
+<rect x="60" y="190" width="300" height="120" rx="16" fill="#16223d" stroke="#33497a"/>
+<text x="210" y="240" font-weight="700">agent-manifest.json</text><text x="210" y="276" fill="#94a3b8">index + peer policy</text>
+<rect x="450" y="190" width="300" height="120" rx="16" fill="#16223d" stroke="#33497a"/>
+<text x="600" y="240" font-weight="700">networks/tokoagent.json</text><text x="600" y="276" fill="#94a3b8">data-only network definition</text>
+<rect x="840" y="190" width="300" height="120" rx="16" fill="#16223d" stroke="#33497a"/>
+<text x="990" y="240" font-weight="700">runtime.js</text><text x="990" y="276" fill="#94a3b8">validate · route · trace</text>
+<path d="M360 250 H440 M750 250 H830" stroke="#f59e0b" stroke-width="4" marker-end="url(#a)"/>
+<rect x="450" y="380" width="300" height="84" rx="16" fill="#1e2c4d" stroke="#f59e0b"/>
+<text x="600" y="418" font-weight="700">shopkeeper (front agent)</text><text x="600" y="448" fill="#94a3b8">delegates by intent</text>
+<path d="M990 310 V420 H760" stroke="#f59e0b" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<g font-size="20">
+<rect x="120" y="520" width="260" height="64" rx="14" fill="#16223d" stroke="#33497a"/><text x="250" y="560">pricing_agent</text>
+<rect x="470" y="520" width="260" height="64" rx="14" fill="#16223d" stroke="#33497a"/><text x="600" y="560">stock_agent</text>
+<rect x="820" y="520" width="260" height="64" rx="14" fill="#16223d" stroke="#33497a"/><text x="950" y="560">copy_agent</text>
+</g>
+<path d="M540 464 L300 510 M600 464 V510 M660 464 L900 510" stroke="#7dd3fc" stroke-width="3" fill="none"/>
+<text x="600" y="612" text-anchor="middle" font-size="19" fill="#94a3b8">Free local tools by default · optional BYOK model · peer loading only with consent</text>
+</g>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#f59e0b"/></marker></defs>
+</svg>
